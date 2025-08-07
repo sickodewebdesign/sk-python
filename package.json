@@ -1,0 +1,44 @@
+{
+  "name": "sk-python",
+  "displayName": "SK Python",
+  "description": "Sic Kode Python Extension Pack",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#3B82F6",
+    "theme": "dark"
+  },
+  "author": {
+    "name": "Sergiu Waxmann",
+    "email": "sergiu@sickode.com"
+  },
+  "publisher": "sickode",
+  "repository": "https://github.com/sickodewebdesign/sk-python",
+  "version": "1.0.0",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "keywords": [
+    "SK",
+    "Sic Kode",
+    "Sic Kode Web Design",
+    "SK Python",
+    "Sic Kode Python",
+    "Sic Kode Web Design Python",
+    "SK Python Extension Pack",
+    "Sic Kode Python Extension Pack",
+    "Sic Kode Web Design Python Extension Pack"
+  ],
+  "extensionPack": [
+    "ms-python.black-formatter",
+    "ms-python.isort",
+    "ms-python.python"
+  ],
+  "scripts": {
+    "build": "vsce package",
+    "publish": "vsce publish"
+  }
+}
